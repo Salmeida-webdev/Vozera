@@ -1,0 +1,12 @@
+node_modules/
+*.tgz
+*.tar
+*.log
+.openai/
+.netlify/
+.env
+.env.*
+dist/assets/transformers.min.js
+dist/assets/ort-wasm-simd-threaded.jsep.mjs
+dist/assets/ort-wasm-simd-threaded.jsep.wasm
+dist/_headers
